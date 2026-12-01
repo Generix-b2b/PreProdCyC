@@ -1,6 +1,6 @@
 # Generix Spain · E-Invoicing · Developer Documentation
 
-🌐 **Web:** [CAMBIAR_URL_WEB](CAMBIAR_URL_WEB)
+🌐 **Web:** [https://github.com/Generix-b2b/GenerixCyC](https://github.com/Generix-b2b/GenerixCyC)
 
 [Español](#español) · [English](#english)
 
