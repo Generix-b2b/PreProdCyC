@@ -41,7 +41,6 @@ InvoiceGNX
         ├── PaymentDetails[]    Vencimientos y medio de pago
         └── AdditionalData      Documentos relacionados y anexos
 ```
-```
 <!-- REVISAR: completar con los bloques de primer nivel que falten (p. ej. FileHeader) -->
 
 El detalle de cada bloque está en la pestaña **Estructura**. Pulsa 🔗 en cualquier tipo para saltar a su definición.
