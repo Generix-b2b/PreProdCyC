@@ -161,7 +161,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C001.json",
+   "json": "Json/C001.json",
    "xcbl": "xcbl/C001.xcbl.xml"
   },
   {
@@ -175,7 +175,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C002.json",
+   "json": "Json/C002.json",
    "xcbl": "xcbl/C002.xcbl.xml"
   },
   {
@@ -189,7 +189,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C003.json",
+   "json": "Json/C003.json",
    "xcbl": "xcbl/C003.xcbl.xml"
   },
   {
@@ -203,7 +203,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C004.json",
+   "json": "Json/C004.json",
    "xcbl": "xcbl/C004.xcbl.xml"
   },
   {
@@ -217,7 +217,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C005.json",
+   "json": "Json/C005.json",
    "xcbl": "xcbl/C005.xcbl.xml"
   },
   {
@@ -231,7 +231,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C006.json",
+   "json": "Json/C006.json",
    "xcbl": "xcbl/C006.xcbl.xml"
   },
   {
@@ -245,7 +245,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C007.json",
+   "json": "Json/C007.json",
    "xcbl": "xcbl/C007.xcbl.xml"
   },
   {
@@ -259,7 +259,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C008.json",
+   "json": "Json/C008.json",
    "xcbl": "xcbl/C008.xcbl.xml"
   },
   {
@@ -273,7 +273,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C009.json",
+   "json": "Json/C009.json",
    "xcbl": "xcbl/C009.xcbl.xml"
   },
   {
@@ -287,7 +287,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C010.json",
+   "json": "Json/C010.json",
    "xcbl": "xcbl/C010.xcbl.xml"
   },
   {
@@ -301,7 +301,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C011.json",
+   "json": "Json/C011.json",
    "xcbl": "xcbl/C011.xcbl.xml"
   },
   {
@@ -315,7 +315,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C012.json",
+   "json": "Json/C012.json",
    "xcbl": "xcbl/C012.xcbl.xml"
   },
   {
@@ -329,7 +329,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C013.json",
+   "json": "Json/C013.json",
    "xcbl": "xcbl/C013.xcbl.xml"
   },
   {
@@ -343,7 +343,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C014.json",
+   "json": "Json/C014.json",
    "xcbl": "xcbl/C014.xcbl.xml"
   },
   {
@@ -357,7 +357,7 @@
     "Proveedor Ejemplo SL",
     "Ayuntamiento de Ejemplo"
    ],
-   "json": "json/C015.json",
+   "json": "Json/C015.json",
    "xcbl": "xcbl/C015.xcbl.xml"
   },
   {
@@ -371,7 +371,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C016.json",
+   "json": "Json/C016.json",
    "xcbl": "xcbl/C016.xcbl.xml"
   },
   {
@@ -385,7 +385,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C017.json",
+   "json": "Json/C017.json",
    "xcbl": "xcbl/C017.xcbl.xml"
   },
   {
@@ -399,7 +399,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C018.json",
+   "json": "Json/C018.json",
    "xcbl": "xcbl/C018.xcbl.xml"
   },
   {
@@ -413,7 +413,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C019.json",
+   "json": "Json/C019.json",
    "xcbl": "xcbl/C019.xcbl.xml"
   },
   {
@@ -427,7 +427,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C020.json",
+   "json": "Json/C020.json",
    "xcbl": "xcbl/C020.xcbl.xml"
   },
   {
@@ -441,7 +441,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C021.json",
+   "json": "Json/C021.json",
    "xcbl": "xcbl/C021.xcbl.xml"
   },
   {
@@ -455,7 +455,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C022.json",
+   "json": "Json/C022.json",
    "xcbl": "xcbl/C022.xcbl.xml"
   },
   {
@@ -469,7 +469,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C023.json",
+   "json": "Json/C023.json",
    "xcbl": "xcbl/C023.xcbl.xml"
   },
   {
@@ -483,7 +483,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C024.json",
+   "json": "Json/C024.json",
    "xcbl": "xcbl/C024.xcbl.xml"
   },
   {
@@ -497,7 +497,7 @@
     "Proveedor Ejemplo SL",
     "Ana López Ejemplo"
    ],
-   "json": "json/C025.json",
+   "json": "Json/C025.json",
    "xcbl": "xcbl/C025.xcbl.xml"
   },
   {
@@ -511,7 +511,7 @@
     "Proveedor Ejemplo SL",
     "Ana López Ejemplo"
    ],
-   "json": "json/C026.json",
+   "json": "Json/C026.json",
    "xcbl": "xcbl/C026.xcbl.xml"
   },
   {
@@ -525,7 +525,7 @@
     "Lucía Martín Ejemplo",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C027.json",
+   "json": "Json/C027.json",
    "xcbl": "xcbl/C027.xcbl.xml"
   },
   {
@@ -539,7 +539,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C028.json",
+   "json": "Json/C028.json",
    "xcbl": "xcbl/C028.xcbl.xml"
   },
   {
@@ -553,7 +553,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C029.json",
+   "json": "Json/C029.json",
    "xcbl": "xcbl/C029.xcbl.xml"
   },
   {
@@ -567,7 +567,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C030.json",
+   "json": "Json/C030.json",
    "xcbl": "xcbl/C030.xcbl.xml"
   },
   {
@@ -581,7 +581,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C031.json",
+   "json": "Json/C031.json",
    "xcbl": "xcbl/C031.xcbl.xml"
   },
   {
@@ -595,7 +595,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C032.json",
+   "json": "Json/C032.json",
    "xcbl": "xcbl/C032.xcbl.xml"
   },
   {
@@ -609,7 +609,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C033.json",
+   "json": "Json/C033.json",
    "xcbl": "xcbl/C033.xcbl.xml"
   },
   {
@@ -623,7 +623,7 @@
     "Lucía Martín Ejemplo",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C034.json",
+   "json": "Json/C034.json",
    "xcbl": "xcbl/C034.xcbl.xml"
   },
   {
@@ -637,7 +637,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C035.json",
+   "json": "Json/C035.json",
    "xcbl": "xcbl/C035.xcbl.xml"
   },
   {
@@ -651,7 +651,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C036.json",
+   "json": "Json/C036.json",
    "xcbl": "xcbl/C036.xcbl.xml"
   },
   {
@@ -665,7 +665,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C037.json",
+   "json": "Json/C037.json",
    "xcbl": "xcbl/C037.xcbl.xml"
   },
   {
@@ -679,7 +679,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C038.json",
+   "json": "Json/C038.json",
    "xcbl": "xcbl/C038.xcbl.xml"
   },
   {
@@ -693,7 +693,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C039.json",
+   "json": "Json/C039.json",
    "xcbl": "xcbl/C039.xcbl.xml"
   },
   {
@@ -707,7 +707,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C040.json",
+   "json": "Json/C040.json",
    "xcbl": "xcbl/C040.xcbl.xml"
   },
   {
@@ -721,7 +721,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C041.json",
+   "json": "Json/C041.json",
    "xcbl": "xcbl/C041.xcbl.xml"
   },
   {
@@ -735,7 +735,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C042.json",
+   "json": "Json/C042.json",
    "xcbl": "xcbl/C042.xcbl.xml"
   },
   {
@@ -749,7 +749,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C043.json",
+   "json": "Json/C043.json",
    "xcbl": "xcbl/C043.xcbl.xml"
   },
   {
@@ -763,7 +763,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C044.json",
+   "json": "Json/C044.json",
    "xcbl": "xcbl/C044.xcbl.xml"
   },
   {
@@ -777,7 +777,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C045.json",
+   "json": "Json/C045.json",
    "xcbl": "xcbl/C045.xcbl.xml"
   },
   {
@@ -791,7 +791,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C046.json",
+   "json": "Json/C046.json",
    "xcbl": "xcbl/C046.xcbl.xml"
   },
   {
@@ -805,7 +805,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C047.json",
+   "json": "Json/C047.json",
    "xcbl": "xcbl/C047.xcbl.xml"
   },
   {
@@ -819,7 +819,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C048.json",
+   "json": "Json/C048.json",
    "xcbl": "xcbl/C048.xcbl.xml"
   },
   {
@@ -833,7 +833,7 @@
     "Proveedor Ejemplo SL",
     "Ayuntamiento de Ejemplo"
    ],
-   "json": "json/C049.json",
+   "json": "Json/C049.json",
    "xcbl": "xcbl/C049.xcbl.xml"
   },
   {
@@ -847,7 +847,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C050.json",
+   "json": "Json/C050.json",
    "xcbl": "xcbl/C050.xcbl.xml"
   },
   {
@@ -861,7 +861,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C051.json",
+   "json": "Json/C051.json",
    "xcbl": "xcbl/C051.xcbl.xml"
   },
   {
@@ -875,7 +875,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C052.json",
+   "json": "Json/C052.json",
    "xcbl": "xcbl/C052.xcbl.xml"
   },
   {
@@ -889,7 +889,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C053.json",
+   "json": "Json/C053.json",
    "xcbl": "xcbl/C053.xcbl.xml"
   },
   {
@@ -903,7 +903,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C054.json",
+   "json": "Json/C054.json",
    "xcbl": "xcbl/C054.xcbl.xml"
   },
   {
@@ -917,7 +917,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C055.json",
+   "json": "Json/C055.json",
    "xcbl": "xcbl/C055.xcbl.xml"
   },
   {
@@ -931,7 +931,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C056.json",
+   "json": "Json/C056.json",
    "xcbl": "xcbl/C056.xcbl.xml"
   },
   {
@@ -945,7 +945,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C057.json",
+   "json": "Json/C057.json",
    "xcbl": "xcbl/C057.xcbl.xml"
   },
   {
@@ -959,7 +959,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C058.json",
+   "json": "Json/C058.json",
    "xcbl": "xcbl/C058.xcbl.xml"
   },
   {
@@ -973,7 +973,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C059.json",
+   "json": "Json/C059.json",
    "xcbl": "xcbl/C059.xcbl.xml"
   },
   {
@@ -987,7 +987,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C060.json",
+   "json": "Json/C060.json",
    "xcbl": "xcbl/C060.xcbl.xml"
   },
   {
@@ -1001,7 +1001,7 @@
     "Proveedor Ejemplo SL",
     "Ayuntamiento de Ejemplo"
    ],
-   "json": "json/C061.json",
+   "json": "Json/C061.json",
    "xcbl": "xcbl/C061.xcbl.xml"
   },
   {
@@ -1015,7 +1015,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C062.json",
+   "json": "Json/C062.json",
    "xcbl": "xcbl/C062.xcbl.xml"
   },
   {
@@ -1029,7 +1029,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C063.json",
+   "json": "Json/C063.json",
    "xcbl": "xcbl/C063.xcbl.xml"
   },
   {
@@ -1043,7 +1043,7 @@
     "Lucía Martín Ejemplo",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C064.json",
+   "json": "Json/C064.json",
    "xcbl": "xcbl/C064.xcbl.xml"
   },
   {
@@ -1057,7 +1057,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C065.json",
+   "json": "Json/C065.json",
    "xcbl": "xcbl/C065.xcbl.xml"
   },
   {
@@ -1071,7 +1071,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C066.json",
+   "json": "Json/C066.json",
    "xcbl": "xcbl/C066.xcbl.xml"
   },
   {
@@ -1085,7 +1085,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C067.json",
+   "json": "Json/C067.json",
    "xcbl": "xcbl/C067.xcbl.xml"
   },
   {
@@ -1099,7 +1099,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C068.json",
+   "json": "Json/C068.json",
    "xcbl": "xcbl/C068.xcbl.xml"
   },
   {
@@ -1113,7 +1113,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C069.json",
+   "json": "Json/C069.json",
    "xcbl": "xcbl/C069.xcbl.xml"
   },
   {
@@ -1127,7 +1127,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C070.json",
+   "json": "Json/C070.json",
    "xcbl": "xcbl/C070.xcbl.xml"
   },
   {
@@ -1141,7 +1141,7 @@
     "Lucía Martín Ejemplo",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C071.json",
+   "json": "Json/C071.json",
    "xcbl": "xcbl/C071.xcbl.xml"
   },
   {
@@ -1155,7 +1155,7 @@
     "Lucía Martín Ejemplo",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C072.json",
+   "json": "Json/C072.json",
    "xcbl": "xcbl/C072.xcbl.xml"
   },
   {
@@ -1169,7 +1169,7 @@
     "Lucía Martín Ejemplo",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C073.json",
+   "json": "Json/C073.json",
    "xcbl": "xcbl/C073.xcbl.xml"
   },
   {
@@ -1183,7 +1183,7 @@
     "Lucía Martín Ejemplo",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C074.json",
+   "json": "Json/C074.json",
    "xcbl": "xcbl/C074.xcbl.xml"
   },
   {
@@ -1197,7 +1197,7 @@
     "Lucía Martín Ejemplo",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C075.json",
+   "json": "Json/C075.json",
    "xcbl": "xcbl/C075.xcbl.xml"
   },
   {
@@ -1211,7 +1211,7 @@
     "Lucía Martín Ejemplo",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C076.json",
+   "json": "Json/C076.json",
    "xcbl": "xcbl/C076.xcbl.xml"
   },
   {
@@ -1225,7 +1225,7 @@
     "Lucía Martín Ejemplo",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C077.json",
+   "json": "Json/C077.json",
    "xcbl": "xcbl/C077.xcbl.xml"
   },
   {
@@ -1239,7 +1239,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C078.json",
+   "json": "Json/C078.json",
    "xcbl": "xcbl/C078.xcbl.xml"
   },
   {
@@ -1253,7 +1253,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C079.json",
+   "json": "Json/C079.json",
    "xcbl": "xcbl/C079.xcbl.xml"
   },
   {
@@ -1267,7 +1267,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C080.json",
+   "json": "Json/C080.json",
    "xcbl": "xcbl/C080.xcbl.xml"
   },
   {
@@ -1281,7 +1281,7 @@
     "Lucía Martín Ejemplo",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C081.json",
+   "json": "Json/C081.json",
    "xcbl": "xcbl/C081.xcbl.xml"
   },
   {
@@ -1295,7 +1295,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C082.json",
+   "json": "Json/C082.json",
    "xcbl": "xcbl/C082.xcbl.xml"
   },
   {
@@ -1309,7 +1309,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C083.json",
+   "json": "Json/C083.json",
    "xcbl": "xcbl/C083.xcbl.xml"
   },
   {
@@ -1323,7 +1323,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C084.json",
+   "json": "Json/C084.json",
    "xcbl": "xcbl/C084.xcbl.xml"
   },
   {
@@ -1337,7 +1337,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C085.json",
+   "json": "Json/C085.json",
    "xcbl": "xcbl/C085.xcbl.xml"
   },
   {
@@ -1351,7 +1351,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C086.json",
+   "json": "Json/C086.json",
    "xcbl": "xcbl/C086.xcbl.xml"
   },
   {
@@ -1365,7 +1365,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C087.json",
+   "json": "Json/C087.json",
    "xcbl": "xcbl/C087.xcbl.xml"
   },
   {
@@ -1379,7 +1379,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C088.json",
+   "json": "Json/C088.json",
    "xcbl": "xcbl/C088.xcbl.xml"
   },
   {
@@ -1393,7 +1393,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C089.json",
+   "json": "Json/C089.json",
    "xcbl": "xcbl/C089.xcbl.xml"
   },
   {
@@ -1407,7 +1407,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C090.json",
+   "json": "Json/C090.json",
    "xcbl": "xcbl/C090.xcbl.xml"
   },
   {
@@ -1421,7 +1421,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C091.json",
+   "json": "Json/C091.json",
    "xcbl": "xcbl/C091.xcbl.xml"
   },
   {
@@ -1435,7 +1435,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C092.json",
+   "json": "Json/C092.json",
    "xcbl": "xcbl/C092.xcbl.xml"
   },
   {
@@ -1449,7 +1449,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C093.json",
+   "json": "Json/C093.json",
    "xcbl": "xcbl/C093.xcbl.xml"
   },
   {
@@ -1463,7 +1463,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C094.json",
+   "json": "Json/C094.json",
    "xcbl": "xcbl/C094.xcbl.xml"
   },
   {
@@ -1477,7 +1477,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C095.json",
+   "json": "Json/C095.json",
    "xcbl": "xcbl/C095.xcbl.xml"
   },
   {
@@ -1491,7 +1491,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C096.json",
+   "json": "Json/C096.json",
    "xcbl": "xcbl/C096.xcbl.xml"
   },
   {
@@ -1505,7 +1505,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C097.json",
+   "json": "Json/C097.json",
    "xcbl": "xcbl/C097.xcbl.xml"
   },
   {
@@ -1519,7 +1519,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C098.json",
+   "json": "Json/C098.json",
    "xcbl": "xcbl/C098.xcbl.xml"
   },
   {
@@ -1533,7 +1533,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C099.json",
+   "json": "Json/C099.json",
    "xcbl": "xcbl/C099.xcbl.xml"
   },
   {
@@ -1547,7 +1547,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C100.json",
+   "json": "Json/C100.json",
    "xcbl": "xcbl/C100.xcbl.xml"
   },
   {
@@ -1561,7 +1561,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C101.json",
+   "json": "Json/C101.json",
    "xcbl": "xcbl/C101.xcbl.xml"
   },
   {
@@ -1575,7 +1575,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C102.json",
+   "json": "Json/C102.json",
    "xcbl": "xcbl/C102.xcbl.xml"
   },
   {
@@ -1589,7 +1589,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C103.json",
+   "json": "Json/C103.json",
    "xcbl": "xcbl/C103.xcbl.xml"
   },
   {
@@ -1603,7 +1603,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C104.json",
+   "json": "Json/C104.json",
    "xcbl": "xcbl/C104.xcbl.xml"
   },
   {
@@ -1617,7 +1617,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C105.json",
+   "json": "Json/C105.json",
    "xcbl": "xcbl/C105.xcbl.xml"
   },
   {
@@ -1631,7 +1631,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C106.json",
+   "json": "Json/C106.json",
    "xcbl": "xcbl/C106.xcbl.xml"
   },
   {
@@ -1645,7 +1645,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C107.json",
+   "json": "Json/C107.json",
    "xcbl": "xcbl/C107.xcbl.xml"
   },
   {
@@ -1659,7 +1659,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C108.json",
+   "json": "Json/C108.json",
    "xcbl": "xcbl/C108.xcbl.xml"
   },
   {
@@ -1673,7 +1673,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C109.json",
+   "json": "Json/C109.json",
    "xcbl": "xcbl/C109.xcbl.xml"
   },
   {
@@ -1687,7 +1687,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C110.json",
+   "json": "Json/C110.json",
    "xcbl": "xcbl/C110.xcbl.xml"
   },
   {
@@ -1701,7 +1701,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C111.json",
+   "json": "Json/C111.json",
    "xcbl": "xcbl/C111.xcbl.xml"
   },
   {
@@ -1715,7 +1715,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C112.json",
+   "json": "Json/C112.json",
    "xcbl": "xcbl/C112.xcbl.xml"
   },
   {
@@ -1729,7 +1729,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/C113.json",
+   "json": "Json/C113.json",
    "xcbl": "xcbl/C113.xcbl.xml"
   },
   {
@@ -1743,7 +1743,7 @@
     "Proveedor Complejo Ejemplo SL",
     "Cliente Complejo Ejemplo SL"
    ],
-   "json": "json/CX01.json",
+   "json": "Json/CX01.json",
    "xcbl": "xcbl/CX01.xcbl.xml"
   },
   {
@@ -1757,7 +1757,7 @@
     "Proveedor Complejo Ejemplo SL",
     "Cliente Complejo Ejemplo SL"
    ],
-   "json": "json/CX02.json",
+   "json": "Json/CX02.json",
    "xcbl": "xcbl/CX02.xcbl.xml"
   },
   {
@@ -1771,7 +1771,7 @@
     "Proveedor Complejo Ejemplo SL",
     "Ana López Ejemplo"
    ],
-   "json": "json/CX03.json",
+   "json": "Json/CX03.json",
    "xcbl": "xcbl/CX03.xcbl.xml"
   },
   {
@@ -1785,7 +1785,7 @@
     "Lucía Martín Ejemplo",
     "Cliente Complejo Ejemplo SL"
    ],
-   "json": "json/CX04.json",
+   "json": "Json/CX04.json",
    "xcbl": "xcbl/CX04.xcbl.xml"
   },
   {
@@ -1799,7 +1799,7 @@
     "Proveedor Complejo Ejemplo SL",
     "Cliente Complejo Ejemplo SL"
    ],
-   "json": "json/CX05.json",
+   "json": "Json/CX05.json",
    "xcbl": "xcbl/CX05.xcbl.xml"
   },
   {
@@ -1813,7 +1813,7 @@
     "Proveedor Complejo Ejemplo SL",
     "Cliente Complejo Ejemplo SL"
    ],
-   "json": "json/CX06.json",
+   "json": "Json/CX06.json",
    "xcbl": "xcbl/CX06.xcbl.xml"
   },
   {
@@ -1827,7 +1827,7 @@
     "Proveedor Complejo Ejemplo SL",
     "Cliente Complejo Ejemplo SL"
    ],
-   "json": "json/CX07.json",
+   "json": "Json/CX07.json",
    "xcbl": "xcbl/CX07.xcbl.xml"
   },
   {
@@ -1841,7 +1841,7 @@
     "Proveedor Complejo Ejemplo SL",
     "Cliente Complejo Ejemplo SL"
    ],
-   "json": "json/CX08.json",
+   "json": "Json/CX08.json",
    "xcbl": "xcbl/CX08.xcbl.xml"
   },
   {
@@ -1855,7 +1855,7 @@
     "Proveedor Complejo Ejemplo SL",
     "Cliente Complejo Ejemplo SL"
    ],
-   "json": "json/CX09.json",
+   "json": "Json/CX09.json",
    "xcbl": "xcbl/CX09.xcbl.xml"
   },
   {
@@ -1869,7 +1869,7 @@
     "Proveedor Complejo Ejemplo SL",
     "Cliente Complejo Ejemplo SL"
    ],
-   "json": "json/CX10.json",
+   "json": "Json/CX10.json",
    "xcbl": "xcbl/CX10.xcbl.xml"
   },
   {
@@ -1883,7 +1883,7 @@
     "Proveedor Complejo Ejemplo SL",
     "Cliente Complejo Ejemplo SL"
    ],
-   "json": "json/CX11.json",
+   "json": "Json/CX11.json",
    "xcbl": "xcbl/CX11.xcbl.xml"
   },
   {
@@ -1897,7 +1897,7 @@
     "Proveedor Complejo Ejemplo SL",
     "Cliente Complejo Ejemplo SL"
    ],
-   "json": "json/CX12.json",
+   "json": "Json/CX12.json",
    "xcbl": "xcbl/CX12.xcbl.xml"
   },
   {
@@ -1911,7 +1911,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A001.json",
+   "json": "Json/A001.json",
    "xcbl": "xcbl/A001.xcbl.xml"
   },
   {
@@ -1925,7 +1925,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A002.json",
+   "json": "Json/A002.json",
    "xcbl": "xcbl/A002.xcbl.xml"
   },
   {
@@ -1939,7 +1939,7 @@
     "Proveedor Complejo Ejemplo SL",
     "Cliente Complejo Ejemplo SL"
    ],
-   "json": "json/A003.json",
+   "json": "Json/A003.json",
    "xcbl": "xcbl/A003.xcbl.xml"
   },
   {
@@ -1953,7 +1953,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A004.json",
+   "json": "Json/A004.json",
    "xcbl": "xcbl/A004.xcbl.xml"
   },
   {
@@ -1967,7 +1967,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A005.json",
+   "json": "Json/A005.json",
    "xcbl": "xcbl/A005.xcbl.xml"
   },
   {
@@ -1981,7 +1981,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A006.json",
+   "json": "Json/A006.json",
    "xcbl": "xcbl/A006.xcbl.xml"
   },
   {
@@ -1995,7 +1995,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A007.json",
+   "json": "Json/A007.json",
    "xcbl": "xcbl/A007.xcbl.xml"
   },
   {
@@ -2009,7 +2009,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A008.json",
+   "json": "Json/A008.json",
    "xcbl": "xcbl/A008.xcbl.xml"
   },
   {
@@ -2023,7 +2023,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A009.json",
+   "json": "Json/A009.json",
    "xcbl": "xcbl/A009.xcbl.xml"
   },
   {
@@ -2037,7 +2037,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A010.json",
+   "json": "Json/A010.json",
    "xcbl": "xcbl/A010.xcbl.xml"
   },
   {
@@ -2051,7 +2051,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A011.json",
+   "json": "Json/A011.json",
    "xcbl": "xcbl/A011.xcbl.xml"
   },
   {
@@ -2065,7 +2065,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A012.json",
+   "json": "Json/A012.json",
    "xcbl": "xcbl/A012.xcbl.xml"
   },
   {
@@ -2079,7 +2079,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A013.json",
+   "json": "Json/A013.json",
    "xcbl": "xcbl/A013.xcbl.xml"
   },
   {
@@ -2093,7 +2093,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A014.json",
+   "json": "Json/A014.json",
    "xcbl": "xcbl/A014.xcbl.xml"
   },
   {
@@ -2107,7 +2107,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A015.json",
+   "json": "Json/A015.json",
    "xcbl": "xcbl/A015.xcbl.xml"
   },
   {
@@ -2121,7 +2121,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A016.json",
+   "json": "Json/A016.json",
    "xcbl": "xcbl/A016.xcbl.xml"
   },
   {
@@ -2135,7 +2135,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A017.json",
+   "json": "Json/A017.json",
    "xcbl": "xcbl/A017.xcbl.xml"
   },
   {
@@ -2149,7 +2149,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A018.json",
+   "json": "Json/A018.json",
    "xcbl": "xcbl/A018.xcbl.xml"
   },
   {
@@ -2163,7 +2163,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A019.json",
+   "json": "Json/A019.json",
    "xcbl": "xcbl/A019.xcbl.xml"
   },
   {
@@ -2177,7 +2177,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A020.json",
+   "json": "Json/A020.json",
    "xcbl": "xcbl/A020.xcbl.xml"
   },
   {
@@ -2191,7 +2191,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A021.json",
+   "json": "Json/A021.json",
    "xcbl": "xcbl/A021.xcbl.xml"
   },
   {
@@ -2205,7 +2205,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A022.json",
+   "json": "Json/A022.json",
    "xcbl": "xcbl/A022.xcbl.xml"
   },
   {
@@ -2219,7 +2219,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A023.json",
+   "json": "Json/A023.json",
    "xcbl": "xcbl/A023.xcbl.xml"
   },
   {
@@ -2233,7 +2233,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A024.json",
+   "json": "Json/A024.json",
    "xcbl": "xcbl/A024.xcbl.xml"
   },
   {
@@ -2247,7 +2247,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A025.json",
+   "json": "Json/A025.json",
    "xcbl": "xcbl/A025.xcbl.xml"
   },
   {
@@ -2261,7 +2261,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A026.json",
+   "json": "Json/A026.json",
    "xcbl": "xcbl/A026.xcbl.xml"
   },
   {
@@ -2275,7 +2275,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A027.json",
+   "json": "Json/A027.json",
    "xcbl": "xcbl/A027.xcbl.xml"
   },
   {
@@ -2289,7 +2289,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A028.json",
+   "json": "Json/A028.json",
    "xcbl": "xcbl/A028.xcbl.xml"
   },
   {
@@ -2303,7 +2303,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A029.json",
+   "json": "Json/A029.json",
    "xcbl": "xcbl/A029.xcbl.xml"
   },
   {
@@ -2317,7 +2317,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A030.json",
+   "json": "Json/A030.json",
    "xcbl": "xcbl/A030.xcbl.xml"
   },
   {
@@ -2331,7 +2331,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A031.json",
+   "json": "Json/A031.json",
    "xcbl": "xcbl/A031.xcbl.xml"
   },
   {
@@ -2345,7 +2345,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A032.json",
+   "json": "Json/A032.json",
    "xcbl": "xcbl/A032.xcbl.xml"
   },
   {
@@ -2359,7 +2359,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A033.json",
+   "json": "Json/A033.json",
    "xcbl": "xcbl/A033.xcbl.xml"
   },
   {
@@ -2373,7 +2373,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A034.json",
+   "json": "Json/A034.json",
    "xcbl": "xcbl/A034.xcbl.xml"
   },
   {
@@ -2387,7 +2387,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A035.json",
+   "json": "Json/A035.json",
    "xcbl": "xcbl/A035.xcbl.xml"
   },
   {
@@ -2401,7 +2401,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A036.json",
+   "json": "Json/A036.json",
    "xcbl": "xcbl/A036.xcbl.xml"
   },
   {
@@ -2415,7 +2415,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A037.json",
+   "json": "Json/A037.json",
    "xcbl": "xcbl/A037.xcbl.xml"
   },
   {
@@ -2429,7 +2429,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A038.json",
+   "json": "Json/A038.json",
    "xcbl": "xcbl/A038.xcbl.xml"
   },
   {
@@ -2443,7 +2443,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A039.json",
+   "json": "Json/A039.json",
    "xcbl": "xcbl/A039.xcbl.xml"
   },
   {
@@ -2457,7 +2457,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A040.json",
+   "json": "Json/A040.json",
    "xcbl": "xcbl/A040.xcbl.xml"
   },
   {
@@ -2471,7 +2471,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A041.json",
+   "json": "Json/A041.json",
    "xcbl": "xcbl/A041.xcbl.xml"
   },
   {
@@ -2485,7 +2485,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A042.json",
+   "json": "Json/A042.json",
    "xcbl": "xcbl/A042.xcbl.xml"
   },
   {
@@ -2499,7 +2499,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A043.json",
+   "json": "Json/A043.json",
    "xcbl": "xcbl/A043.xcbl.xml"
   },
   {
@@ -2513,7 +2513,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A044.json",
+   "json": "Json/A044.json",
    "xcbl": "xcbl/A044.xcbl.xml"
   },
   {
@@ -2527,7 +2527,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A045.json",
+   "json": "Json/A045.json",
    "xcbl": "xcbl/A045.xcbl.xml"
   },
   {
@@ -2541,7 +2541,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A046.json",
+   "json": "Json/A046.json",
    "xcbl": "xcbl/A046.xcbl.xml"
   },
   {
@@ -2555,7 +2555,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A047.json",
+   "json": "Json/A047.json",
    "xcbl": "xcbl/A047.xcbl.xml"
   },
   {
@@ -2569,7 +2569,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A048.json",
+   "json": "Json/A048.json",
    "xcbl": "xcbl/A048.xcbl.xml"
   },
   {
@@ -2583,7 +2583,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A049.json",
+   "json": "Json/A049.json",
    "xcbl": "xcbl/A049.xcbl.xml"
   },
   {
@@ -2597,7 +2597,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A050.json",
+   "json": "Json/A050.json",
    "xcbl": "xcbl/A050.xcbl.xml"
   },
   {
@@ -2611,7 +2611,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A051.json",
+   "json": "Json/A051.json",
    "xcbl": "xcbl/A051.xcbl.xml"
   },
   {
@@ -2625,7 +2625,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A052.json",
+   "json": "Json/A052.json",
    "xcbl": "xcbl/A052.xcbl.xml"
   },
   {
@@ -2639,7 +2639,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A053.json",
+   "json": "Json/A053.json",
    "xcbl": "xcbl/A053.xcbl.xml"
   },
   {
@@ -2653,7 +2653,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A054.json",
+   "json": "Json/A054.json",
    "xcbl": "xcbl/A054.xcbl.xml"
   },
   {
@@ -2667,7 +2667,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A055.json",
+   "json": "Json/A055.json",
    "xcbl": "xcbl/A055.xcbl.xml"
   },
   {
@@ -2681,7 +2681,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A056.json",
+   "json": "Json/A056.json",
    "xcbl": "xcbl/A056.xcbl.xml"
   },
   {
@@ -2695,7 +2695,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/A057.json",
+   "json": "Json/A057.json",
    "xcbl": "xcbl/A057.xcbl.xml"
   },
   {
@@ -2709,7 +2709,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/ANT.json",
+   "json": "Json/ANT.json",
    "xcbl": "xcbl/ANT.xcbl.xml"
   },
   {
@@ -2723,7 +2723,7 @@
     "Proveedor Ejemplo SL",
     "Cliente Ejemplo SL"
    ],
-   "json": "json/FIN.json",
+   "json": "Json/FIN.json",
    "xcbl": "xcbl/FIN.xcbl.xml"
   }
  ]
