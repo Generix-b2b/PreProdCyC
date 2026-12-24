@@ -44,9 +44,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-018",
+              "InvoiceNumber": "SPFE-TEST-2026-015-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL"
+              "InvoiceClass": "OO"
             },
             "InvoiceIssueData": {
               "IssueDate": "2026-11-14",
@@ -57,7 +57,6 @@
                 "Tax": {
                   "TaxOperationType": "O",
                   "TaxExemptionReason": "Operación no sujeta al impuesto.",
-                  "TaxExemptionReasonCode": "VATEX-EU-O",
                   "TaxRate": 0,
                   "TaxableBase": {
                     "TotalAmount": 100
@@ -88,7 +87,6 @@
                         "TaxTypeCode": "IVA",
                         "TaxRegimeCode": "01",
                         "TaxOperationType": "O",
-                        "TaxExemptionReasonCode": "VATEX-EU-O",
                         "TaxableBase": {
                           "TotalAmount": 100.0
                         },

@@ -46,9 +46,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-092",
+              "InvoiceNumber": "GNX-LAB-092-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL"
+              "InvoiceClass": "OO"
             },
             "InvoiceIssueData": {
               "IssueDate": "2026-11-14",
@@ -80,7 +80,9 @@
                     },
                     "SpecificTax": {
                       "TaxTypeCode": "IEA",
-                      "TaxAmount": 5
+                      "TaxAmount": 5,
+                      "TaxableBase": 100,
+                      "TaxRate": 5
                     }
                   }
                 }

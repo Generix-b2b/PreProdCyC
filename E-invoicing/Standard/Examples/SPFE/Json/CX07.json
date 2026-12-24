@@ -51,9 +51,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "CX-R-2026-007",
+              "InvoiceNumber": "SPFE-TEST-2026-075-5",
               "InvoiceDocumentType": "384",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "InvoiceDescription": "Rectificación por diferencias de dos facturas anteriores.",
               "Corrective": {
                 "ReasonCode": "R4",
@@ -63,11 +63,11 @@
               },
               "AdditionalPrecedingInvoices": [
                 {
-                  "InvoiceNumber": "CX-F-2026-101",
+                  "InvoiceNumber": "CX-F-2026-101-1",
                   "InvoiceIssueDate": "2026-11-02"
                 },
                 {
-                  "InvoiceNumber": "CX-F-2026-102",
+                  "InvoiceNumber": "CX-F-2026-102-1",
                   "InvoiceIssueDate": "2026-11-04"
                 }
               ]

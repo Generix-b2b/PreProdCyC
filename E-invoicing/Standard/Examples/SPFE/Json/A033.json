@@ -46,11 +46,11 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "R-RE-R1-I-2026-001",
+              "InvoiceNumber": "SPFE-TEST-2026-086-5",
               "InvoiceDocumentType": "471",
-              "InvoiceClass": "COPIA",
+              "InvoiceClass": "OC",
               "Corrective": {
-                "InvoiceNumber": "F-RE-R1-2025-001",
+                "InvoiceNumber": "F-RE-R1-2025-001-1",
                 "InvoiceIssueDate": "2025-10-20",
                 "ReasonCode": "R1",
                 "ReasonDescription": "Descuento posterior pactado sobre la operación original (art. 80.Uno LIVA).",

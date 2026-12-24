@@ -1,0 +1,200 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-25",
+      "Modality": "I",
+      "InvoiceIssuerType": "EM",
+      "SubmissionDate": "2026-11-22"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "PersonTypeCode": "J",
+              "ResidenceTypeCode": "R",
+              "TaxIdentificationNumber": "ESB00000018"
+            },
+            "PartyIdentification": "B00000018",
+            "LegalEntity": {
+              "CorporateName": "Proveedor Complejo Ejemplo SL",
+              "LegalRegistrationIdentifier": "B00000018",
+              "Address": {
+                "Address": "Calle de la Muestra 1",
+                "PostCode": "51001",
+                "Town": "Ceuta",
+                "Province": "Ceuta",
+                "CountryCode": "ES"
+              }
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "PersonTypeCode": "J",
+              "ResidenceTypeCode": "R",
+              "TaxIdentificationNumber": "ESB00000026"
+            },
+            "PartyIdentification": "B00000026",
+            "LegalEntity": {
+              "CorporateName": "Cliente Complejo Ejemplo SL",
+              "LegalRegistrationIdentifier": "B00000026",
+              "Address": {
+                "Address": "Calle de la Muestra 2",
+                "PostCode": "51001",
+                "Town": "Ceuta",
+                "Province": "Ceuta",
+                "CountryCode": "ES"
+              }
+            }
+          }
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "SPFE-TEST-2026-093-5",
+              "InvoiceDocumentType": "380",
+              "InvoiceClass": "OO",
+              "InvoiceDescription": "IPSI: descuento de línea, descuento global y cargo global con NationalTaxType IPSI y categoría M."
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-22",
+              "InvoiceCurrencyCode": "EUR",
+              "LanguageName": "es"
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 1,
+                  "ItemDescription": "Licencia anual",
+                  "Quantity": 1,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IPSI",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "M",
+                        "TaxRate": 4,
+                        "TaxableBase": {
+                          "TotalAmount": 171
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 6.84
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 180,
+                  "TotalCost": 171,
+                  "Discounts": [
+                    {
+                      "Discount": {
+                        "DiscountTypeCode": "S",
+                        "DiscountReason": "Descuento comercial 5 %",
+                        "DiscountRate": 5,
+                        "DiscountAmount": 9
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 2,
+                  "ItemDescription": "Soporte ampliado",
+                  "Quantity": 2,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IPSI",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "M",
+                        "TaxRate": 4,
+                        "TaxableBase": {
+                          "TotalAmount": 80
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 3.2
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 40,
+                  "TotalCost": 80
+                }
+              }
+            ],
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxTypeCode": "IPSI",
+                  "TaxRegimeCode": "01",
+                  "TaxOperationType": "M",
+                  "TaxRate": 4,
+                  "TaxableBase": {
+                    "TotalAmount": 235
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 9.4
+                  }
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "TotalNetAmount": 251,
+              "TotalGrossAmount": 235,
+              "TotalTaxOutputs": 9.4,
+              "InvoiceTotal": 244.4,
+              "TotalPayableAmount": 244.4,
+              "GeneralDiscounts": [
+                {
+                  "Discount": {
+                    "DiscountTypeCode": "REGE",
+                    "DiscountReason": "Descuento por volumen",
+                    "DiscountAmount": 20,
+                    "DiscountTax": {
+                      "TaxTypeCode": "M",
+                      "TaxRate": 4,
+                      "TaxRegimeCode": "01",
+                      "NationalTaxType": "IPSI"
+                    }
+                  }
+                }
+              ],
+              "GeneralCharges": [
+                {
+                  "Charge": {
+                    "ChargeTypeCode": "REGE",
+                    "ChargeReason": "Gastos de gestión",
+                    "ChargeAmount": 4,
+                    "ChargeTax": {
+                      "TaxTypeCode": "M",
+                      "TaxRate": 4,
+                      "TaxRegimeCode": "01",
+                      "NationalTaxType": "IPSI"
+                    }
+                  }
+                }
+              ],
+              "TotalGeneralDiscounts": 20,
+              "TotalGeneralCharges": 4
+            },
+            "PaymentDetails": [
+              {
+                "Installment": {
+                  "InstallmentDueDate": "2026-12-22",
+                  "PaymentMeans": "30",
+                  "PaymentTermsNote": "Pago al vencimiento. Vencimiento: 2026-12-22",
+                  "Account": {
+                    "IBAN": "ES9121000418450200051332"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -44,9 +44,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-063",
+              "InvoiceNumber": "SPFE-TEST-2026-043-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "Notes": [
                 {
                   "Note": {
@@ -71,7 +71,8 @@
                   },
                   "TaxAmount": {
                     "TotalAmount": 0
-                  }
+                  },
+                  "TaxExemptionReasonCode": "IGIC_DL1_2025_CAP_I"
                 }
               }
             ],
@@ -102,7 +103,8 @@
                         "TaxAmount": {
                           "TotalAmount": 0.0
                         },
-                        "TaxExemptionReason": "Entrega comercial exenta por comerciante minorista, art. 27 del texto refundido del IGIC."
+                        "TaxExemptionReason": "Entrega comercial exenta por comerciante minorista, art. 27 del texto refundido del IGIC.",
+                        "TaxExemptionReasonCode": "IGIC_DL1_2025_CAP_I"
                       }
                     }
                   ],

@@ -46,9 +46,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "AF-2026-009",
+              "InvoiceNumber": "SPFE-TEST-2026-006-5",
               "InvoiceDocumentType": "389",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "Notes": [
                 {
                   "Note": {

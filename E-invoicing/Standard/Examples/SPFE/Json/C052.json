@@ -44,9 +44,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-052",
+              "InvoiceNumber": "SPFE-TEST-2026-032-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "InvoiceDescription": "Entrega de bienes expedidos fuera del territorio de aplicación del impuesto por el vendedor. Se presupone acreditación aduanera de la salida."
             },
             "InvoiceIssueData": {
@@ -58,7 +58,6 @@
                 "Tax": {
                   "TaxOperationType": "G",
                   "TaxExemptionReason": "Exportación de bienes fuera de la Unión.",
-                  "TaxExemptionReasonCode": "VATEX-EU-G",
                   "TaxRate": 0,
                   "TaxableBase": {
                     "TotalAmount": 100
@@ -89,7 +88,6 @@
                         "TaxTypeCode": "IGIC",
                         "TaxRegimeCode": "02",
                         "TaxOperationType": "G",
-                        "TaxExemptionReasonCode": "VATEX-EU-G",
                         "TaxRate": 0,
                         "TaxableBase": {
                           "TotalAmount": 100.0

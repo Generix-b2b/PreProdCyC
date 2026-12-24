@@ -44,9 +44,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-054",
+              "InvoiceNumber": "SPFE-TEST-2026-034-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "Notes": [
                 {
                   "Note": {
@@ -71,7 +71,8 @@
                   },
                   "TaxAmount": {
                     "TotalAmount": 0
-                  }
+                  },
+                  "TaxExemptionReasonCode": "IGIC_DL1_2025_CAP_I"
                 }
               }
             ],
@@ -102,7 +103,8 @@
                         "TaxAmount": {
                           "TotalAmount": 0.0
                         },
-                        "TaxExemptionReason": "Mediación exenta en la entrega de oro de inversión sin renuncia a la exención."
+                        "TaxExemptionReason": "Mediación exenta en la entrega de oro de inversión sin renuncia a la exención.",
+                        "TaxExemptionReasonCode": "IGIC_DL1_2025_CAP_I"
                       }
                     }
                   ],

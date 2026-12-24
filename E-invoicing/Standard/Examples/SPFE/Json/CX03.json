@@ -32,12 +32,12 @@
             "TaxIdentification": {
               "PersonTypeCode": "F",
               "ResidenceTypeCode": "R",
-              "TaxIdentificationNumber": "ES00000026A"
+              "TaxIdentificationNumber": "ESB00000018"
             },
-            "PartyIdentification": "00000026A",
+            "PartyIdentification": "B00000018",
             "LegalEntity": {
               "CorporateName": "Ana López Ejemplo",
-              "LegalRegistrationIdentifier": "00000026A",
+              "LegalRegistrationIdentifier": "B00000018",
               "Address": {
                 "Address": "Avenida de Prueba 2",
                 "PostCode": "28002",
@@ -51,9 +51,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "CX-2026-003",
+              "InvoiceNumber": "SPFE-TEST-2026-071-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "InvoiceDescription": "Operación con IVA y recargo de equivalencia en dos grupos fiscales."
             },
             "InvoiceIssueData": {

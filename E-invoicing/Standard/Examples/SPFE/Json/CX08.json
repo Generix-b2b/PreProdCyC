@@ -51,9 +51,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "CX-R-2026-008",
+              "InvoiceNumber": "SPFE-TEST-2026-076-5",
               "InvoiceDocumentType": "384",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "InvoiceDescription": "Rectificativa por sustitución: se informa de los importes de la factura sustituida.",
               "Corrective": {
                 "ReasonCode": "R4",
@@ -65,8 +65,7 @@
                   "TaxAmount": 136.5,
                   "ChargeAmount": 0
                 },
-                "SingleInvoiceReplacement": true,
-                "InvoiceNumber": "CX-F-2026-103",
+                "InvoiceNumber": "CX-F-2026-103-1",
                 "InvoiceIssueDate": "2026-11-07"
               }
             },

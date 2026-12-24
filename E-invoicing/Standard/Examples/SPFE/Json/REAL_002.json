@@ -3,8 +3,8 @@
     "FileHeader": {
       "SchemaVersion": "GNX-SPFE-2026-11-14",
       "Modality": "I",
-      "InvoiceIssuerType": "TE",
-      "SubmissionDate": "2026-11-24"
+      "InvoiceIssuerType": "EM",
+      "SubmissionDate": "2026-11-20"
     },
     "Invoices": [
       {
@@ -41,74 +41,46 @@
                 "CountryCode": "ES"
               }
             }
-          },
-          "ThirdParty": [
-            {
-              "TaxIdentification": {
-                "TaxIdentificationNumber": "B00000034"
-              },
-              "LegalEntity": {
-                "CorporateName": "Tercero Expedidor Ejemplo SL",
-                "Address": {
-                  "Address": "Calle de la Muestra 3",
-                  "PostCode": "28003",
-                  "Town": "Madrid",
-                  "Province": "Madrid",
-                  "CountryCode": "ES"
-                }
-              }
-            }
-          ]
+          }
         },
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "R-TE-R4-S-2026-001",
-              "InvoiceDocumentType": "384",
-              "InvoiceClass": "COPIA",
-              "Corrective": {
-                "InvoiceNumber": "F-TE-R4-2025-001",
-                "InvoiceIssueDate": "2025-10-20",
-                "ReasonCode": "R4",
-                "ReasonDescription": "Corrección de un error material de precio en la factura anterior.",
-                "CorrectionMethod": "S",
-                "CorrectiveAmounts": {
-                  "GrossAmount": 100,
-                  "TaxAmount": 21
-                }
-              }
+              "InvoiceNumber": "SPFE-TEST-2026-095-5",
+              "InvoiceDocumentType": "380",
+              "InvoiceClass": "OO"
             },
             "InvoiceIssueData": {
-              "IssueDate": "2026-11-24",
+              "IssueDate": "2026-11-10",
               "InvoiceCurrencyCode": "EUR"
             },
             "TaxesOutputs": [
               {
                 "Tax": {
                   "TaxOperationType": "S",
-                  "TaxRate": 21,
+                  "TaxRate": 10.0,
                   "TaxableBase": {
-                    "TotalAmount": 80.0
+                    "TotalAmount": 186.0
                   },
                   "TaxAmount": {
-                    "TotalAmount": 16.8
+                    "TotalAmount": 18.6
                   }
                 }
               }
             ],
             "InvoiceTotals": {
-              "TotalNetAmount": 80.0,
-              "TotalGrossAmount": 80.0,
-              "TotalTaxOutputs": 16.8,
-              "InvoiceTotal": 96.8,
-              "TotalPayableAmount": 96.8
+              "TotalNetAmount": 186.0,
+              "TotalGrossAmount": 186.0,
+              "TotalTaxOutputs": 18.6,
+              "InvoiceTotal": 204.6,
+              "TotalPayableAmount": 204.6
             },
             "Items": [
               {
                 "InvoiceLine": {
                   "SequenceNumber": "1",
-                  "ItemDescription": "Corrección de un error material de precio en la factura anterior.",
-                  "Quantity": 1,
+                  "ItemDescription": "Alimentos preparados",
+                  "Quantity": 15.0,
                   "UnitOfMeasure": "C62",
                   "TaxesOutputs": [
                     {
@@ -116,18 +88,26 @@
                         "TaxTypeCode": "IVA",
                         "TaxRegimeCode": "01",
                         "TaxOperationType": "S",
-                        "TaxRate": 21,
+                        "TaxRate": 10.0,
                         "TaxableBase": {
-                          "TotalAmount": 80.0
+                          "TotalAmount": 186.0
                         },
                         "TaxAmount": {
-                          "TotalAmount": 16.8
+                          "TotalAmount": 18.6
                         }
                       }
                     }
                   ],
-                  "NetUnitPrice": 80.0,
-                  "TotalCost": 80.0
+                  "NetUnitPrice": 12.4,
+                  "TotalCost": 186.0
+                }
+              }
+            ],
+            "PaymentDetails": [
+              {
+                "Installment": {
+                  "InstallmentDueDate": "2026-12-14",
+                  "PaymentTermsNote": "Pago al vencimiento."
                 }
               }
             ]

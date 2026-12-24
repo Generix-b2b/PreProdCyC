@@ -46,9 +46,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "REG-CAJA-LOCAL-001",
+              "InvoiceNumber": "SPFE-TEST-2026-090-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "Notes": [
                 {
                   "Note": {

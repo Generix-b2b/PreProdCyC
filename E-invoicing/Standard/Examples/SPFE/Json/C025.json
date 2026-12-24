@@ -28,10 +28,10 @@
           },
           "BuyerParty": {
             "TaxIdentification": {
-              "TaxIdentificationNumber": "ES00000026A",
+              "TaxIdentificationNumber": "ESB00000018",
               "PersonTypeCode": "F"
             },
-            "PartyIdentification": "00000026A",
+            "PartyIdentification": "B00000018",
             "LegalEntity": {
               "CorporateName": "Ana López Ejemplo",
               "Address": {
@@ -47,9 +47,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "RE-2026-001",
+              "InvoiceNumber": "SPFE-TEST-2026-020-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL"
+              "InvoiceClass": "OO"
             },
             "InvoiceIssueData": {
               "IssueDate": "2026-11-10",

@@ -46,9 +46,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-106",
+              "InvoiceNumber": "SPFE-TEST-2026-066-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL"
+              "InvoiceClass": "OO"
             },
             "InvoiceIssueData": {
               "IssueDate": "2026-11-14",

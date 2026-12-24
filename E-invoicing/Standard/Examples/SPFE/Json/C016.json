@@ -46,9 +46,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-016",
+              "InvoiceNumber": "SPFE-TEST-2026-013-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL"
+              "InvoiceClass": "OO"
             },
             "InvoiceIssueData": {
               "IssueDate": "2026-11-14",
@@ -59,14 +59,14 @@
                 "Tax": {
                   "TaxOperationType": "E",
                   "TaxExemptionReason": "Prestación sanitaria exenta: art. 132.1.c de la Directiva 2006/112/CE.",
-                  "TaxExemptionReasonCode": "VATEX-EU-132-1C",
                   "TaxRate": 0,
                   "TaxableBase": {
                     "TotalAmount": 100
                   },
                   "TaxAmount": {
                     "TotalAmount": 0
-                  }
+                  },
+                  "TaxExemptionReasonCode": "IVA_ART_20"
                 }
               }
             ],
@@ -90,14 +90,14 @@
                         "TaxTypeCode": "IVA",
                         "TaxRegimeCode": "01",
                         "TaxOperationType": "E",
-                        "TaxExemptionReasonCode": "VATEX-EU-132-1C",
                         "TaxRate": 0,
                         "TaxableBase": {
                           "TotalAmount": 100.0
                         },
                         "TaxAmount": {
                           "TotalAmount": 0.0
-                        }
+                        },
+                        "TaxExemptionReasonCode": "IVA_ART_20"
                       }
                     }
                   ],

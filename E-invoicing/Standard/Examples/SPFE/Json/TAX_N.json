@@ -4,7 +4,7 @@
       "SchemaVersion": "GNX-SPFE-2026-11-14",
       "Modality": "I",
       "InvoiceIssuerType": "EM",
-      "SubmissionDate": "2026-11-24"
+      "SubmissionDate": "2026-11-20"
     },
     "Invoices": [
       {
@@ -34,10 +34,11 @@
             "LegalEntity": {
               "CorporateName": "Cliente Ejemplo SL",
               "Address": {
-                "Address": "12 rue du Port",
-                "CountryCode": "FR",
-                "Town": "Lyon",
-                "PostCode": "69002"
+                "Address": "Calle de la Muestra 2",
+                "PostCode": "28002",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
               }
             }
           }
@@ -45,19 +46,18 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "DIR-2026-001",
+              "InvoiceNumber": "SPFE-TEST-2026-094-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL",
-              "InvoiceDescription": "Servicio para el establecimiento permanente español del cliente, con dirección postal en Francia y NIF español."
+              "InvoiceClass": "OO"
             },
             "InvoiceIssueData": {
-              "IssueDate": "2026-11-24",
+              "IssueDate": "2026-11-10",
               "InvoiceCurrencyCode": "EUR"
             },
             "TaxesOutputs": [
               {
                 "Tax": {
-                  "TaxOperationType": "S",
+                  "TaxOperationType": "N",
                   "TaxRate": 21,
                   "TaxableBase": {
                     "TotalAmount": 100
@@ -86,8 +86,8 @@
                     {
                       "Tax": {
                         "TaxTypeCode": "IVA",
-                        "TaxRegimeCode": "01",
-                        "TaxOperationType": "S",
+                        "TaxRegimeCode": "06",
+                        "TaxOperationType": "N",
                         "TaxRate": 21,
                         "TaxableBase": {
                           "TotalAmount": 100.0

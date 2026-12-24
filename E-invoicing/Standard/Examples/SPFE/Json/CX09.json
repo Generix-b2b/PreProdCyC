@@ -51,9 +51,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "CX-2026-009",
+              "InvoiceNumber": "SPFE-TEST-2026-077-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "InvoiceDescription": "Combina una prestación sujeta al 21 % y otra exenta."
             },
             "InvoiceIssueData": {
@@ -107,8 +107,8 @@
                         "TaxAmount": {
                           "TotalAmount": 0
                         },
-                        "TaxExemptionReasonCode": "VATEX-EU-132-1I",
-                        "TaxExemptionReason": "Formación exenta: artículo 132.1.i de la Directiva 2006/112/CE"
+                        "TaxExemptionReason": "Formación exenta: artículo 132.1.i de la Directiva 2006/112/CE",
+                        "TaxExemptionReasonCode": "IVA_ART_20"
                       }
                     }
                   ],
@@ -144,8 +144,8 @@
                   "TaxAmount": {
                     "TotalAmount": 0
                   },
-                  "TaxExemptionReasonCode": "VATEX-EU-132-1I",
-                  "TaxExemptionReason": "Formación exenta: artículo 132.1.i de la Directiva 2006/112/CE"
+                  "TaxExemptionReason": "Formación exenta: artículo 132.1.i de la Directiva 2006/112/CE",
+                  "TaxExemptionReasonCode": "IVA_ART_20"
                 }
               }
             ],

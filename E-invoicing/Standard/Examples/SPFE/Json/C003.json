@@ -46,9 +46,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "F-2026-014",
+              "InvoiceNumber": "SPFE-TEST-2026-002-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "COPIA"
+              "InvoiceClass": "OC"
             },
             "InvoiceIssueData": {
               "IssueDate": "2026-11-10",

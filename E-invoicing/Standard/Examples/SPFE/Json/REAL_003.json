@@ -46,69 +46,60 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-085",
+              "InvoiceNumber": "SPFE-TEST-2026-096-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL"
+              "InvoiceClass": "OO"
             },
             "InvoiceIssueData": {
-              "IssueDate": "2026-11-14",
+              "IssueDate": "2026-11-10",
               "InvoiceCurrencyCode": "EUR"
             },
             "TaxesOutputs": [
               {
                 "Tax": {
                   "TaxOperationType": "S",
-                  "TaxRate": 21,
+                  "TaxRate": 4.0,
                   "TaxableBase": {
-                    "TotalAmount": 105
+                    "TotalAmount": 540.0
                   },
                   "TaxAmount": {
-                    "TotalAmount": 22.05
+                    "TotalAmount": 21.6
                   }
                 }
               }
             ],
             "InvoiceTotals": {
-              "TotalNetAmount": 105,
-              "TotalGrossAmount": 105,
-              "TotalTaxOutputs": 22.05,
-              "InvoiceTotal": 127.05,
-              "TotalPayableAmount": 127.05
+              "TotalNetAmount": 540.0,
+              "TotalGrossAmount": 540.0,
+              "TotalTaxOutputs": 21.6,
+              "InvoiceTotal": 561.6,
+              "TotalPayableAmount": 561.6
             },
             "Items": [
               {
                 "InvoiceLine": {
                   "SequenceNumber": "1",
-                  "ItemDescription": "Servicio de mantenimiento",
-                  "Quantity": 1,
+                  "ItemDescription": "Libros impresos",
+                  "Quantity": 30.0,
                   "UnitOfMeasure": "C62",
-                  "Charges": [
-                    {
-                      "Charge": {
-                        "ChargeReason": "Impuesto especial sobre los hidrocarburos.",
-                        "ChargeTaxTypeCode": "IEH",
-                        "ChargeAmount": 5
-                      }
-                    }
-                  ],
                   "TaxesOutputs": [
                     {
                       "Tax": {
                         "TaxTypeCode": "IVA",
                         "TaxRegimeCode": "01",
                         "TaxOperationType": "S",
-                        "TaxRate": 21,
+                        "TaxRate": 4.0,
                         "TaxableBase": {
-                          "TotalAmount": 105.0
+                          "TotalAmount": 540.0
                         },
                         "TaxAmount": {
-                          "TotalAmount": 22.05
+                          "TotalAmount": 21.6
                         }
                       }
                     }
                   ],
-                  "NetUnitPrice": 100,
-                  "TotalCost": 105
+                  "NetUnitPrice": 18.0,
+                  "TotalCost": 540.0
                 }
               }
             ],

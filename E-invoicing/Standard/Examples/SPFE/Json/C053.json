@@ -44,9 +44,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-053",
+              "InvoiceNumber": "SPFE-TEST-2026-033-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "Notes": [
                 {
                   "Note": {

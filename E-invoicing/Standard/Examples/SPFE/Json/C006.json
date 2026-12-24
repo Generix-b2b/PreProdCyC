@@ -46,16 +46,16 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "C-LAB-006",
+              "InvoiceNumber": "SPFE-TEST-2026-005-5",
               "InvoiceDocumentType": "388",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "AdditionalPrecedingInvoices": [
                 {
-                  "InvoiceNumber": "T-2026-087",
+                  "InvoiceNumber": "T-2026-087-1",
                   "InvoiceIssueDate": "2026-11-10"
                 },
                 {
-                  "InvoiceNumber": "T-2026-088",
+                  "InvoiceNumber": "T-2026-088-1",
                   "InvoiceIssueDate": "2026-11-11"
                 }
               ]

@@ -51,9 +51,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "CX-2026-001",
+              "InvoiceNumber": "SPFE-TEST-2026-069-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "InvoiceDescription": "Caso complejo con tres líneas y tres tipos de IVA."
             },
             "InvoiceIssueData": {

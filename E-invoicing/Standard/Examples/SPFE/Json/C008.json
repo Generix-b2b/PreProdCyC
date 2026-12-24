@@ -46,11 +46,11 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "RAF-LAB-008",
+              "InvoiceNumber": "SPFE-TEST-2026-007-5",
               "InvoiceDocumentType": "471",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "Corrective": {
-                "InvoiceNumber": "AF-2026-009",
+                "InvoiceNumber": "AF-2026-009-1",
                 "ReasonCode": "R4",
                 "InvoiceIssueDate": "2026-11-10",
                 "CorrectionMethod": "I"

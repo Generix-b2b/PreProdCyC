@@ -1,0 +1,201 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-25",
+      "Modality": "I",
+      "InvoiceIssuerType": "EM",
+      "SubmissionDate": "2026-11-22"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "PersonTypeCode": "J",
+              "ResidenceTypeCode": "R",
+              "TaxIdentificationNumber": "ESB00000018"
+            },
+            "PartyIdentification": "B00000018",
+            "LegalEntity": {
+              "CorporateName": "Proveedor Complejo Ejemplo SL",
+              "LegalRegistrationIdentifier": "B00000018",
+              "Address": {
+                "Address": "Calle de Ejemplo 1",
+                "PostCode": "28001",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "PersonTypeCode": "J",
+              "ResidenceTypeCode": "U",
+              "TaxIdentificationNumber": "500000018"
+            },
+            "LegalEntity": {
+              "CorporateName": "Cliente UE Ejemplo Lda",
+              "LegalRegistrationIdentifier": "500000018",
+              "Address": {
+                "Address": "Rua de Exemplo 3",
+                "PostCode": "1000-001",
+                "Town": "Lisboa",
+                "Province": "Lisboa",
+                "CountryCode": "PT"
+              }
+            }
+          }
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "GNX-LAB-N001-5",
+              "InvoiceDocumentType": "380",
+              "InvoiceClass": "OO",
+              "InvoiceDescription": "Servicios a una empresa establecida en la UE (ResidenceTypeCode U): operación no sujeta por reglas de localización, con descuento de línea, descuento global y cargo global."
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-22",
+              "InvoiceCurrencyCode": "EUR",
+              "LanguageName": "es"
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 1,
+                  "ItemDescription": "Licencia anual",
+                  "Quantity": 1,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "O",
+                        "TaxableBase": {
+                          "TotalAmount": 171
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 0
+                        },
+                        "TaxExemptionReasonCode": "NO_SUJETA_LOCALIZACION"
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 180,
+                  "TotalCost": 171,
+                  "Discounts": [
+                    {
+                      "Discount": {
+                        "DiscountTypeCode": "S",
+                        "DiscountReason": "Descuento comercial 5 %",
+                        "DiscountRate": 5,
+                        "DiscountAmount": 9
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 2,
+                  "ItemDescription": "Soporte ampliado",
+                  "Quantity": 2,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "O",
+                        "TaxableBase": {
+                          "TotalAmount": 80
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 0
+                        },
+                        "TaxExemptionReasonCode": "NO_SUJETA_LOCALIZACION"
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 40,
+                  "TotalCost": 80
+                }
+              }
+            ],
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxTypeCode": "IVA",
+                  "TaxRegimeCode": "01",
+                  "TaxOperationType": "O",
+                  "TaxRate": 0,
+                  "TaxableBase": {
+                    "TotalAmount": 235
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 0
+                  },
+                  "TaxExemptionReason": "Servicios a empresario establecido en la UE: no sujeto en España por las reglas de localización.",
+                  "TaxExemptionReasonCode": "NO_SUJETA_LOCALIZACION"
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "TotalNetAmount": 251,
+              "TotalGrossAmount": 235,
+              "TotalTaxOutputs": 0,
+              "InvoiceTotal": 235,
+              "TotalPayableAmount": 235,
+              "GeneralDiscounts": [
+                {
+                  "Discount": {
+                    "DiscountTypeCode": "REGE",
+                    "DiscountReason": "Descuento por volumen",
+                    "DiscountAmount": 20,
+                    "DiscountTax": {
+                      "TaxTypeCode": "O",
+                      "TaxRate": 0,
+                      "TaxRegimeCode": "01",
+                      "NationalTaxType": "IVA"
+                    }
+                  }
+                }
+              ],
+              "GeneralCharges": [
+                {
+                  "Charge": {
+                    "ChargeTypeCode": "REGE",
+                    "ChargeReason": "Gastos de gestión",
+                    "ChargeAmount": 4,
+                    "ChargeTax": {
+                      "TaxTypeCode": "O",
+                      "TaxRate": 0,
+                      "TaxRegimeCode": "01",
+                      "NationalTaxType": "IVA"
+                    }
+                  }
+                }
+              ],
+              "TotalGeneralDiscounts": 20,
+              "TotalGeneralCharges": 4
+            },
+            "PaymentDetails": [
+              {
+                "Installment": {
+                  "InstallmentDueDate": "2026-12-22",
+                  "PaymentMeans": "30",
+                  "PaymentTermsNote": "Pago al vencimiento. Vencimiento: 2026-12-22",
+                  "Account": {
+                    "IBAN": "ES9121000418450200051332"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

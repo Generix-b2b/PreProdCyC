@@ -12,9 +12,9 @@
           "SellerParty": {
             "TaxIdentification": {
               "PersonTypeCode": "F",
-              "TaxIdentificationNumber": "ES00000018H"
+              "TaxIdentificationNumber": "ESB00000018"
             },
-            "PartyIdentification": "00000018H",
+            "PartyIdentification": "B00000018",
             "LegalEntity": {
               "CorporateName": "Lucía Martín Ejemplo",
               "Address": {
@@ -24,7 +24,7 @@
                 "Province": "Madrid",
                 "CountryCode": "ES"
               },
-              "LegalRegistrationIdentifier": "00000018H"
+              "LegalRegistrationIdentifier": "B00000018"
             }
           },
           "BuyerParty": {
@@ -47,9 +47,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-072",
+              "InvoiceNumber": "SPFE-TEST-2026-050-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL"
+              "InvoiceClass": "OO"
             },
             "InvoiceIssueData": {
               "IssueDate": "2026-11-14",

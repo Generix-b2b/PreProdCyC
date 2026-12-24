@@ -46,11 +46,11 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "R-LAB-005",
+              "InvoiceNumber": "SPFE-TEST-2026-004-5",
               "InvoiceDocumentType": "384",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "Corrective": {
-                "InvoiceNumber": "F-2026-014",
+                "InvoiceNumber": "F-2026-014-1",
                 "ReasonCode": "R4",
                 "ReasonDescription": "Otros motivos de rectificación (R4).",
                 "InvoiceIssueDate": "2026-11-10",

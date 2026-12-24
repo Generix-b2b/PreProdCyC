@@ -46,9 +46,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-111",
+              "InvoiceNumber": "SPFE-TEST-2026-068-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL"
+              "InvoiceClass": "OO"
             },
             "InvoiceIssueData": {
               "IssueDate": "2026-11-14",
@@ -110,17 +110,7 @@
                   "PaymentTermsNote": "Pago al vencimiento."
                 }
               }
-            ],
-            "AdditionalData": {
-              "RelatedDocuments": [
-                {
-                  "QRAttachment": {
-                    "DocumentDescription": "VERIFACTU",
-                    "URL": "https://example.invalid/qr/GNX-LAB-111"
-                  }
-                }
-              ]
-            }
+            ]
           }
         ]
       }

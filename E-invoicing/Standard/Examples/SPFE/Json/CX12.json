@@ -66,20 +66,20 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "TE-CANJE-2026-012",
+              "InvoiceNumber": "SPFE-TEST-2026-080-5",
               "InvoiceDocumentType": "388",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "AdditionalPrecedingInvoices": [
                 {
-                  "InvoiceNumber": "FS-2026-001",
+                  "InvoiceNumber": "FS-2026-001-1",
                   "InvoiceIssueDate": "2026-11-01"
                 },
                 {
-                  "InvoiceNumber": "FS-2026-002",
+                  "InvoiceNumber": "FS-2026-002-1",
                   "InvoiceIssueDate": "2026-11-01"
                 },
                 {
-                  "InvoiceNumber": "FS-2026-003",
+                  "InvoiceNumber": "FS-2026-003-1",
                   "InvoiceIssueDate": "2026-11-01"
                 }
               ],
@@ -209,7 +209,7 @@
                   "PaymentMeans": "30",
                   "PaymentTermsNote": "Pago al vencimiento.",
                   "Account": {
-                    "AccountNumber": "ES9121000418450200051332"
+                    "IBAN": "ES9121000418450200051332"
                   }
                 }
               }

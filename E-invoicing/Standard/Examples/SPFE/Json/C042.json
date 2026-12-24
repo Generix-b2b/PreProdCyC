@@ -46,9 +46,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-042",
+              "InvoiceNumber": "SPFE-TEST-2026-025-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL"
+              "InvoiceClass": "OO"
             },
             "InvoiceIssueData": {
               "IssueDate": "2026-11-14",
@@ -59,7 +59,6 @@
                 "Tax": {
                   "TaxOperationType": "E",
                   "TaxExemptionReason": "Operación exenta de oro de inversión.",
-                  "TaxExemptionReasonCode": "VATEX-ES-IVA140BIS",
                   "TaxRate": 0,
                   "TaxableBase": {
                     "TotalAmount": 100
@@ -90,7 +89,6 @@
                         "TaxTypeCode": "IVA",
                         "TaxRegimeCode": "04",
                         "TaxOperationType": "E",
-                        "TaxExemptionReasonCode": "VATEX-ES-IVA140BIS",
                         "TaxRate": 0,
                         "TaxableBase": {
                           "TotalAmount": 100.0

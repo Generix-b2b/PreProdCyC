@@ -51,9 +51,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "CX-2026-010",
+              "InvoiceNumber": "SPFE-TEST-2026-078-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "InvoiceDescription": "Operación con inversión del sujeto pasivo.",
               "Notes": [
                 {
@@ -89,7 +89,6 @@
                         "TaxAmount": {
                           "TotalAmount": 0
                         },
-                        "TaxExemptionReasonCode": "VATEX-EU-AE",
                         "TaxExemptionReason": "Inversión del sujeto pasivo"
                       }
                     }
@@ -117,7 +116,6 @@
                         "TaxAmount": {
                           "TotalAmount": 0
                         },
-                        "TaxExemptionReasonCode": "VATEX-EU-AE",
                         "TaxExemptionReason": "Inversión del sujeto pasivo"
                       }
                     }
@@ -140,7 +138,6 @@
                   "TaxAmount": {
                     "TotalAmount": 0
                   },
-                  "TaxExemptionReasonCode": "VATEX-EU-AE",
                   "TaxExemptionReason": "Inversión del sujeto pasivo"
                 }
               }

@@ -46,9 +46,9 @@
         "Invoice": [
           {
             "InvoiceHeader": {
-              "InvoiceNumber": "GNX-LAB-017",
+              "InvoiceNumber": "SPFE-TEST-2026-014-5",
               "InvoiceDocumentType": "380",
-              "InvoiceClass": "ORIGINAL",
+              "InvoiceClass": "OO",
               "Notes": [
                 {
                   "Note": {
@@ -67,7 +67,6 @@
                 "Tax": {
                   "TaxOperationType": "AE",
                   "TaxExemptionReason": "Inversión del sujeto pasivo.",
-                  "TaxExemptionReasonCode": "VATEX-EU-AE",
                   "TaxRate": 0,
                   "TaxableBase": {
                     "TotalAmount": 100
@@ -98,7 +97,6 @@
                         "TaxTypeCode": "IVA",
                         "TaxRegimeCode": "01",
                         "TaxOperationType": "AE",
-                        "TaxExemptionReasonCode": "VATEX-EU-AE",
                         "TaxRate": 0,
                         "TaxableBase": {
                           "TotalAmount": 100.0
